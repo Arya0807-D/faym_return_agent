@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+data/return_results.xlsx
+data/*.xlsx.bak
+logs/*.log
+.venv/
+venv/
+.DS_Store
+node_modules/
+.next/
